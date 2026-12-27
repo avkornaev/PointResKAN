@@ -1,0 +1,500 @@
+{"epoch": 1, "train": 499.71180267333983, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 2, "train": 206.17986392974854, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 3, "train": 172.13373081207274, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 4, "train": 165.58607688903808, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 5, "train": 166.7106448364258, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 6, "train": 156.79734645843507, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 7, "train": 160.55838054656982, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 8, "train": 153.7931258392334, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 9, "train": 156.0110941696167, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 10, "train": 156.26962306976318, "lr": 0.0004, "lr_schedule": "fixed", "val": 140.41765874598855}
+{"epoch": 11, "train": 152.32266483306884, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 12, "train": 158.51114727020263, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 13, "train": 154.55443378448487, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 14, "train": 162.19306232452394, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 15, "train": 155.12561679840087, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 16, "train": 152.15464458465576, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 17, "train": 154.69902923583984, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 18, "train": 151.53559989929198, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 19, "train": 152.77522136688233, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 20, "train": 152.4560291671753, "lr": 0.0004, "lr_schedule": "fixed", "val": 146.57870223447011}
+{"epoch": 21, "train": 152.90643440246583, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 22, "train": 151.08697074890136, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 23, "train": 154.15306617736817, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 24, "train": 151.5563830947876, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 25, "train": 151.93355159759523, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 26, "train": 151.67173755645751, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 27, "train": 150.21902797698974, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 28, "train": 151.2533917617798, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 29, "train": 152.42480739593506, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 30, "train": 150.3106451034546, "lr": 0.0004, "lr_schedule": "fixed", "val": 137.8623731386173}
+{"epoch": 31, "train": 150.88485103607178, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 32, "train": 152.49521900177, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 33, "train": 149.59639862060547, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 34, "train": 150.80255310058592, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 35, "train": 148.5296757888794, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 36, "train": 149.00097072601318, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 37, "train": 147.72258388519288, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 38, "train": 147.39778358459472, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 39, "train": 148.0036241912842, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 40, "train": 150.41336833953858, "lr": 0.0004, "lr_schedule": "fixed", "val": 140.0771250607094}
+{"epoch": 41, "train": 148.41635272979735, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 42, "train": 150.28404319763183, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 43, "train": 149.90363887786864, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 44, "train": 148.26566543579102, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 45, "train": 149.67023387908935, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 46, "train": 149.2380811691284, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 47, "train": 147.00228687286378, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 48, "train": 146.3971348953247, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 49, "train": 145.87978282928466, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 50, "train": 145.33574668884276, "lr": 0.0004, "lr_schedule": "fixed", "val": 140.53604167293145}
+{"epoch": 51, "train": 145.05486679077148, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 52, "train": 145.88607509613038, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 53, "train": 146.86122131347656, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 54, "train": 144.7035758972168, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 55, "train": 146.27186828613281, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 56, "train": 149.42722484588623, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 57, "train": 148.0031432723999, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 58, "train": 146.72858207702637, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 59, "train": 146.0354272842407, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 60, "train": 143.9140180206299, "lr": 0.0004, "lr_schedule": "fixed", "val": 139.5192226949752}
+{"epoch": 61, "train": 143.6140919494629, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 62, "train": 144.86108402252196, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 63, "train": 142.7939058303833, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 64, "train": 142.07286598205567, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 65, "train": 141.85484706878663, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 66, "train": 143.48171085357666, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 67, "train": 141.5364721298218, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 68, "train": 144.44876796722411, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 69, "train": 144.81624645233154, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 70, "train": 143.81111827850341, "lr": 0.0004, "lr_schedule": "fixed", "val": 141.22095870542512}
+{"epoch": 71, "train": 142.65805316925048, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 72, "train": 141.85074382781983, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 73, "train": 144.27266860961913, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 74, "train": 144.51766761779785, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 75, "train": 141.34589515686037, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 76, "train": 140.87618251800538, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 77, "train": 140.35770183563233, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 78, "train": 139.76695465087892, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 79, "train": 141.46460529327393, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 80, "train": 141.92116744995118, "lr": 0.0004, "lr_schedule": "fixed", "val": 141.81952621457344}
+{"epoch": 81, "train": 141.430509185791, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 82, "train": 142.2696478652954, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 83, "train": 142.65487850189209, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 84, "train": 139.06726188659667, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 85, "train": 137.49518051147462, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 86, "train": 139.11736171722413, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 87, "train": 143.44348220825196, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 88, "train": 143.52945655822754, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 89, "train": 149.05181938171387, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 90, "train": 145.05753910064698, "lr": 0.0004, "lr_schedule": "fixed", "val": 141.47312752011607}
+{"epoch": 91, "train": 142.5951890563965, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 92, "train": 140.46597888946533, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 93, "train": 143.01605335235595, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 94, "train": 139.07504825592042, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 95, "train": 137.26382930755616, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 96, "train": 137.4912589645386, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 97, "train": 136.45070346832276, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 98, "train": 136.3037287902832, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 99, "train": 142.71015872955323, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 100, "train": 140.61300769805908, "lr": 0.0004, "lr_schedule": "fixed", "val": 134.14622276280238}
+{"epoch": 101, "train": 139.908270111084, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 102, "train": 138.52166557312012, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 103, "train": 137.12728462219238, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 104, "train": 136.45137462615966, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 105, "train": 139.14221645355224, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 106, "train": 136.62516174316406, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 107, "train": 134.53060466766357, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 108, "train": 135.51355808258057, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 109, "train": 138.3658417892456, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 110, "train": 136.47093173980713, "lr": 0.0004, "lr_schedule": "fixed", "val": 138.02080577360942}
+{"epoch": 111, "train": 137.27532356262208, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 112, "train": 135.42159236907958, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 113, "train": 136.96277465820313, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 114, "train": 137.5500811767578, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 115, "train": 136.34417274475098, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 116, "train": 135.27824645996094, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 117, "train": 133.30514755249024, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 118, "train": 133.71482093811036, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 119, "train": 133.7367961883545, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 120, "train": 136.62188274383544, "lr": 0.0004, "lr_schedule": "fixed", "val": 139.18737469352965}
+{"epoch": 121, "train": 135.96927265167236, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 122, "train": 136.41282459259034, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 123, "train": 135.0384740447998, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 124, "train": 135.09405303955077, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 125, "train": 133.72322956085205, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 126, "train": 134.29956844329834, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 127, "train": 133.66723533630372, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 128, "train": 132.6339669418335, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 129, "train": 139.3766366958618, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 130, "train": 138.3644655418396, "lr": 0.0004, "lr_schedule": "fixed", "val": 146.06416094637314}
+{"epoch": 131, "train": 138.73268688201904, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 132, "train": 134.50146968841554, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 133, "train": 137.74265106201173, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 134, "train": 136.95505046844482, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 135, "train": 134.19760040283202, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 136, "train": 132.12077911376954, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 137, "train": 131.66085136413574, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 138, "train": 131.10110721588134, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 139, "train": 131.1344906234741, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 140, "train": 129.9471842956543, "lr": 0.0004, "lr_schedule": "fixed", "val": 131.5337875023232}
+{"epoch": 141, "train": 131.05291343688964, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 142, "train": 130.80617988586425, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 143, "train": 133.77499584197997, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 144, "train": 134.61175579071045, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 145, "train": 132.7915640258789, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 146, "train": 130.49017478942872, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 147, "train": 130.40076713562013, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 148, "train": 129.26632682800292, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 149, "train": 130.23548027038575, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 150, "train": 130.49972045898437, "lr": 0.0004, "lr_schedule": "fixed", "val": 135.1336090934249}
+{"epoch": 151, "train": 128.26300189971923, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 152, "train": 130.4235375213623, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 153, "train": 130.1387403869629, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 154, "train": 133.52207733154296, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 155, "train": 131.16825267791748, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 156, "train": 132.3340773010254, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 157, "train": 131.45231292724608, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 158, "train": 134.3086071777344, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 159, "train": 136.12401447296142, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 160, "train": 135.99939792633057, "lr": 0.0004, "lr_schedule": "fixed", "val": 138.55899374783948}
+{"epoch": 161, "train": 134.13403369903565, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 162, "train": 128.75759128570556, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 163, "train": 128.47973503112792, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 164, "train": 128.67194038391114, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 165, "train": 128.6526334953308, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 166, "train": 125.51443824768066, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 167, "train": 126.59152374267578, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 168, "train": 129.1276247406006, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 169, "train": 128.74988971710206, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 170, "train": 128.27874153137208, "lr": 0.0004, "lr_schedule": "fixed", "val": 132.7250549060246}
+{"epoch": 171, "train": 125.77649341583252, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 172, "train": 125.46054195404052, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 173, "train": 125.44815837860108, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 174, "train": 127.60148345947266, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 175, "train": 125.4672945022583, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 176, "train": 125.77916826248169, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 177, "train": 126.30962329864502, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 178, "train": 125.96936756134033, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 179, "train": 130.35419742584227, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 180, "train": 127.45126583099365, "lr": 0.0004, "lr_schedule": "fixed", "val": 128.74162006674874}
+{"epoch": 181, "train": 127.44134120941162, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 182, "train": 126.15412498474122, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 183, "train": 124.74538013458252, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 184, "train": 127.46220901489258, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 185, "train": 125.17226028442383, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 186, "train": 123.44769538879395, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 187, "train": 122.47922924041748, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 188, "train": 123.00228046417236, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 189, "train": 124.99757587432862, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 190, "train": 127.58098091125488, "lr": 0.0004, "lr_schedule": "fixed", "val": 130.10346131611064}
+{"epoch": 191, "train": 126.07757328033448, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 192, "train": 124.928988571167, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 193, "train": 124.4665495300293, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 194, "train": 122.570337600708, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 195, "train": 127.34737186431884, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 196, "train": 126.81144088745117, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 197, "train": 122.51194355010986, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 198, "train": 123.96626838684082, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 199, "train": 122.88915622711181, "lr": 0.0004, "lr_schedule": "fixed"}
+{"epoch": 200, "train": 123.55400177001952, "lr": 0.0004, "lr_schedule": "fixed", "val": 140.95038479520275}
+{"epoch": 201, "train": 118.66725151062012, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 202, "train": 113.77591215133667, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 203, "train": 112.34123268127442, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 204, "train": 111.91562107086182, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 205, "train": 111.34359615325928, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 206, "train": 110.98955043792725, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 207, "train": 110.8879475402832, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 208, "train": 110.47684940338135, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 209, "train": 109.9587795639038, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 210, "train": 109.88661699295044, "lr": 0.0001, "lr_schedule": "fixed", "val": 126.24261764724429}
+{"epoch": 211, "train": 109.62360809326172, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 212, "train": 109.56705905914306, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 213, "train": 109.39318984985351, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 214, "train": 108.87248636245728, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 215, "train": 108.49035884857177, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 216, "train": 108.58647666931152, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 217, "train": 108.94702674865722, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 218, "train": 108.57699520111083, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 219, "train": 108.65466808319091, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 220, "train": 108.1994983291626, "lr": 0.0001, "lr_schedule": "fixed", "val": 128.29672865004113}
+{"epoch": 221, "train": 107.93092987060547, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 222, "train": 108.11199035644532, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 223, "train": 108.37779544830322, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 224, "train": 107.65288494110108, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 225, "train": 107.41762550354004, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 226, "train": 107.24118036270141, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 227, "train": 108.2184806060791, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 228, "train": 107.43345825195313, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 229, "train": 107.39654094696044, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 230, "train": 107.26097862243653, "lr": 0.0001, "lr_schedule": "fixed", "val": 125.75208351875298}
+{"epoch": 231, "train": 106.78652620315552, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 232, "train": 106.77321466445923, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 233, "train": 106.42195434570313, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 234, "train": 105.87224458694457, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 235, "train": 106.33640071868896, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 236, "train": 106.53011085510254, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 237, "train": 106.2693278503418, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 238, "train": 105.40233451843261, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 239, "train": 105.58275693893432, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 240, "train": 105.2089559173584, "lr": 0.0001, "lr_schedule": "fixed", "val": 126.97346298364637}
+{"epoch": 241, "train": 104.49530578613282, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 242, "train": 104.39304313659667, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 243, "train": 104.6835827255249, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 244, "train": 104.94444957733154, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 245, "train": 105.35002613067627, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 246, "train": 105.39908779144287, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 247, "train": 104.32438774108887, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 248, "train": 104.34358524322509, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 249, "train": 104.68466499328613, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 250, "train": 105.25122085571289, "lr": 0.0001, "lr_schedule": "fixed", "val": 131.5231658442596}
+{"epoch": 251, "train": 105.57043106079101, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 252, "train": 103.63656753540039, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 253, "train": 103.42529169082641, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 254, "train": 103.14059911727905, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 255, "train": 103.63791395187378, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 256, "train": 102.80784400939942, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 257, "train": 102.3593310546875, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 258, "train": 102.70346282958984, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 259, "train": 103.03519748687744, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 260, "train": 102.38465545654297, "lr": 0.0001, "lr_schedule": "fixed", "val": 133.04705404243367}
+{"epoch": 261, "train": 102.99902793884277, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 262, "train": 103.30741840362549, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 263, "train": 104.5582670211792, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 264, "train": 103.54657363891602, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 265, "train": 103.13810897827149, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 266, "train": 102.48673898696899, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 267, "train": 101.96146877288818, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 268, "train": 101.97815525054932, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 269, "train": 102.14450923919678, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 270, "train": 101.26033784866333, "lr": 0.0001, "lr_schedule": "fixed", "val": 131.46787473136635}
+{"epoch": 271, "train": 101.39715770721436, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 272, "train": 101.33861705780029, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 273, "train": 102.77163681030274, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 274, "train": 100.95874307632447, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 275, "train": 100.4258581161499, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 276, "train": 102.10108947753906, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 277, "train": 102.2542003250122, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 278, "train": 100.20588706970214, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 279, "train": 100.79816982269287, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 280, "train": 101.55704216003419, "lr": 0.0001, "lr_schedule": "fixed", "val": 130.99818765304443}
+{"epoch": 281, "train": 101.27436363220215, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 282, "train": 101.37899112701416, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 283, "train": 101.37991348266601, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 284, "train": 99.97774738311767, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 285, "train": 100.23010456085206, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 286, "train": 100.77739402770996, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 287, "train": 101.22741878509521, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 288, "train": 99.48874988555909, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 289, "train": 101.07456439971924, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 290, "train": 99.88708339691162, "lr": 0.0001, "lr_schedule": "fixed", "val": 130.49026930435002}
+{"epoch": 291, "train": 99.11022380828858, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 292, "train": 98.64264225006103, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 293, "train": 99.32335186004639, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 294, "train": 100.15329929351806, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 295, "train": 99.79506408691407, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 296, "train": 100.97357448577881, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 297, "train": 100.14556306838989, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 298, "train": 99.1116115951538, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 299, "train": 100.07761814117431, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 300, "train": 99.65394397735595, "lr": 0.0001, "lr_schedule": "fixed", "val": 126.98671634377709}
+{"epoch": 301, "train": 99.17642139434814, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 302, "train": 99.51695938110352, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 303, "train": 97.42825088500976, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 304, "train": 97.96771259307862, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 305, "train": 98.83212242126464, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 306, "train": 98.27642387390136, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 307, "train": 97.67474258422851, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 308, "train": 96.62947818756103, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 309, "train": 96.77200759887695, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 310, "train": 98.51944004058838, "lr": 0.0001, "lr_schedule": "fixed", "val": 135.36721287504457}
+{"epoch": 311, "train": 98.64938064575195, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 312, "train": 98.4672184753418, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 313, "train": 98.14587509155274, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 314, "train": 96.70438707351684, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 315, "train": 96.81125610351563, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 316, "train": 95.75726566314697, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 317, "train": 96.79662353515624, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 318, "train": 95.5973394203186, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 319, "train": 95.52036146163941, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 320, "train": 96.07657821655273, "lr": 0.0001, "lr_schedule": "fixed", "val": 128.1511218168414}
+{"epoch": 321, "train": 95.89116487503051, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 322, "train": 96.01506420135497, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 323, "train": 95.52900970458984, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 324, "train": 97.32128017425538, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 325, "train": 97.30377691268922, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 326, "train": 96.09028190612793, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 327, "train": 95.86985721588135, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 328, "train": 96.68009666442872, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 329, "train": 96.24252830505371, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 330, "train": 96.64314468383789, "lr": 0.0001, "lr_schedule": "fixed", "val": 129.68239839910476}
+{"epoch": 331, "train": 95.4870565032959, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 332, "train": 96.83037017822265, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 333, "train": 96.66926137924195, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 334, "train": 95.98675582885743, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 335, "train": 94.93519329071044, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 336, "train": 94.98777530670166, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 337, "train": 95.00803256988526, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 338, "train": 93.47107471466065, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 339, "train": 93.13085342407227, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 340, "train": 92.8531547164917, "lr": 0.0001, "lr_schedule": "fixed", "val": 130.23307128648435}
+{"epoch": 341, "train": 93.81205726623536, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 342, "train": 95.24787227630615, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 343, "train": 93.79907405853271, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 344, "train": 93.41944179534912, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 345, "train": 92.63059204101563, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 346, "train": 93.9524019241333, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 347, "train": 95.5250495147705, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 348, "train": 96.34481742858887, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 349, "train": 96.03136852264404, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 350, "train": 94.01688285827636, "lr": 0.0001, "lr_schedule": "fixed", "val": 131.9083174328626}
+{"epoch": 351, "train": 93.83919219970703, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 352, "train": 92.59048265457153, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 353, "train": 92.87040885925293, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 354, "train": 93.03775997161866, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 355, "train": 93.73146232604981, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 356, "train": 93.60198101043702, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 357, "train": 94.03597026824951, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 358, "train": 93.5813277053833, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 359, "train": 93.64880464553833, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 360, "train": 92.24422008514404, "lr": 0.0001, "lr_schedule": "fixed", "val": 132.45594020782366}
+{"epoch": 361, "train": 91.7479878616333, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 362, "train": 91.6313009262085, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 363, "train": 92.52002040863037, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 364, "train": 92.38402969360351, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 365, "train": 91.51283256530762, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 366, "train": 91.74455362319947, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 367, "train": 91.8581120300293, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 368, "train": 92.55537614822387, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 369, "train": 92.07671615600586, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 370, "train": 92.26568759918213, "lr": 0.0001, "lr_schedule": "fixed", "val": 131.1487657455684}
+{"epoch": 371, "train": 93.26512222290039, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 372, "train": 94.51139316558837, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 373, "train": 93.81339153289795, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 374, "train": 94.3372114944458, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 375, "train": 95.53243362426758, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 376, "train": 93.2563394165039, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 377, "train": 92.39517456054688, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 378, "train": 91.55609088897705, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 379, "train": 91.40942224502564, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 380, "train": 91.31720237731933, "lr": 0.0001, "lr_schedule": "fixed", "val": 137.6709773530948}
+{"epoch": 381, "train": 90.630034866333, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 382, "train": 90.34007942199707, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 383, "train": 91.3348115158081, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 384, "train": 91.2421590423584, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 385, "train": 91.61521175384522, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 386, "train": 89.83608169555664, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 387, "train": 91.54422857284546, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 388, "train": 92.89147235870361, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 389, "train": 92.19581657409668, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 390, "train": 91.41012413024902, "lr": 0.0001, "lr_schedule": "fixed", "val": 134.4390639472027}
+{"epoch": 391, "train": 90.24675914764404, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 392, "train": 90.2740814590454, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 393, "train": 91.88374294281006, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 394, "train": 92.38778383255004, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 395, "train": 92.1405495262146, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 396, "train": 90.53833980560303, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 397, "train": 89.43336744308472, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 398, "train": 89.73113334655761, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 399, "train": 89.37522972106933, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 400, "train": 89.82592277526855, "lr": 0.0001, "lr_schedule": "fixed", "val": 134.6241545492446}
+{"epoch": 401, "train": 88.78321166992187, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 402, "train": 88.47232231140137, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 403, "train": 88.92667402267456, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 404, "train": 90.47209749221801, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 405, "train": 91.70839382171631, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 406, "train": 90.48574440002442, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 407, "train": 88.66951095581055, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 408, "train": 88.76572479248047, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 409, "train": 88.42255294799804, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 410, "train": 88.57393909454346, "lr": 0.0001, "lr_schedule": "fixed", "val": 129.4940897135634}
+{"epoch": 411, "train": 90.73974075317383, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 412, "train": 89.92767360687256, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 413, "train": 88.86661911010742, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 414, "train": 89.31544189453125, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 415, "train": 90.41561946868896, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 416, "train": 90.87035163879395, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 417, "train": 90.11577735900879, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 418, "train": 90.66198650360107, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 419, "train": 91.07877349853516, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 420, "train": 89.27551723480225, "lr": 0.0001, "lr_schedule": "fixed", "val": 134.93597064638584}
+{"epoch": 421, "train": 89.1276256942749, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 422, "train": 88.00101961135864, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 423, "train": 88.00782651901245, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 424, "train": 88.09099334716797, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 425, "train": 87.20039405822754, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 426, "train": 87.34021160125732, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 427, "train": 89.29313615798951, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 428, "train": 90.07867477416993, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 429, "train": 88.05758563995361, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 430, "train": 87.94431060791015, "lr": 0.0001, "lr_schedule": "fixed", "val": 136.38543002985858}
+{"epoch": 431, "train": 88.0047797012329, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 432, "train": 89.15845043182372, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 433, "train": 89.17796649932862, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 434, "train": 88.05278289794921, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 435, "train": 88.0818934249878, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 436, "train": 87.50199142456054, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 437, "train": 86.62064088821411, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 438, "train": 88.68392311096191, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 439, "train": 88.98881530761719, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 440, "train": 87.76569484710693, "lr": 0.0001, "lr_schedule": "fixed", "val": 137.0847739204472}
+{"epoch": 441, "train": 87.04302486419678, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 442, "train": 86.33896451950073, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 443, "train": 87.00115121841431, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 444, "train": 89.4420556640625, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 445, "train": 88.26564430236816, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 446, "train": 86.84397186279297, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 447, "train": 86.77091367721557, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 448, "train": 86.03878734588623, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 449, "train": 85.77637357711792, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 450, "train": 87.03823959350586, "lr": 0.0001, "lr_schedule": "fixed", "val": 135.74127953354693}
+{"epoch": 451, "train": 86.99513135910034, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 452, "train": 88.21785612106324, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 453, "train": 87.9957474899292, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 454, "train": 87.06444313049316, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 455, "train": 86.73817981719971, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 456, "train": 86.15609262466431, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 457, "train": 86.96741279602051, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 458, "train": 88.08599578857422, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 459, "train": 89.51228424072265, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 460, "train": 87.93564352035523, "lr": 0.0001, "lr_schedule": "fixed", "val": 134.76243846080985}
+{"epoch": 461, "train": 86.66387218475342, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 462, "train": 87.42685924530029, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 463, "train": 87.03401557922363, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 464, "train": 87.02959720611572, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 465, "train": 86.77161159515381, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 466, "train": 86.67383428573608, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 467, "train": 86.478436088562, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 468, "train": 86.02622266769409, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 469, "train": 85.95482749938965, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 470, "train": 85.63252357482911, "lr": 0.0001, "lr_schedule": "fixed", "val": 135.93823722125512}
+{"epoch": 471, "train": 85.65553581237793, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 472, "train": 86.62076091766357, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 473, "train": 86.06909482955933, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 474, "train": 85.5770552444458, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 475, "train": 85.27729133605958, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 476, "train": 85.64454978942871, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 477, "train": 85.0738331604004, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 478, "train": 87.23881183624268, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 479, "train": 86.5418257522583, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 480, "train": 87.67752960205078, "lr": 0.0001, "lr_schedule": "fixed", "val": 142.00785562366846}
+{"epoch": 481, "train": 87.49056095123291, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 482, "train": 86.7956561088562, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 483, "train": 85.9658016204834, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 484, "train": 84.73317310333252, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 485, "train": 86.70701736450195, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 486, "train": 86.02378810882568, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 487, "train": 85.53023265838623, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 488, "train": 83.93832023620605, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 489, "train": 84.88768352508545, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 490, "train": 85.93694965362549, "lr": 0.0001, "lr_schedule": "fixed", "val": 139.17454841831022}
+{"epoch": 491, "train": 84.41364696502686, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 492, "train": 83.50596082687377, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 493, "train": 83.71877141952514, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 494, "train": 84.06493394851685, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 495, "train": 85.06014190673828, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 496, "train": 84.7547674560547, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 497, "train": 84.63289073944092, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 498, "train": 83.73307388305665, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 499, "train": 83.14405160903931, "lr": 0.0001, "lr_schedule": "fixed"}
+{"epoch": 500, "train": 84.52661323547363, "lr": 0.0001, "lr_schedule": "fixed", "val": 138.35761750896853}
