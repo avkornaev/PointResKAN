@@ -8,17 +8,22 @@ from dataset import Scale, coordinates, inputs, targets
 from model import PointResKAN
 
 
+INITIAL_LR = 4e-4
+REDUCED_LR = 1e-4
+
+
 def relative(pred, truth):
     return (pred - truth).norm(dim=-2) / truth.norm(dim=-2).clamp_min(1e-8)
 
 
 def train_epoch(model, optimizer, data, scale, rng, device, cfg, epoch):
     model.train()
-    # IV.1 gives a transition at 2500. We count from 1, switching at 2501.
-    # Changing --epochs does not stretch this schedule. See budget.py.
-    lr = 4e-4 if epoch <= 2500 else 1e-4
-    for group in optimizer.param_groups:
-        group["lr"] = lr
+    if cfg.get("lr_schedule") != "plateau":
+        # IV.1 gives a transition at 2500. We count from 1, switching at 2501.
+        drop_after = cfg.get("lr_drop_after", 2500)
+        lr = INITIAL_LR if epoch <= drop_after else REDUCED_LR
+        for group in optimizer.param_groups:
+            group["lr"] = lr
     rows = data.split("train")
     rng.shuffle(rows)
     total = 0.
@@ -147,6 +152,7 @@ def restore(file, data):
 
 
 def train(data, out, cfg, epochs, device, chunk, resume=False):
+    schedule = cfg.get("lr_schedule", "baseline")
     rng = np.random.default_rng(cfg["seed"])
     torch.manual_seed(cfg["seed"])
     if resume:
@@ -164,19 +170,37 @@ def train(data, out, cfg, epochs, device, chunk, resume=False):
     model.to(device)
     # IV.1 specifies Adam and weight decay 0.05. Our choices: all parameters
     # including biases, PyTorch defaults betas=(0.9, 0.999), eps=1e-8.
-    optimizer = torch.optim.Adam(model.parameters(), lr=4e-4, weight_decay=.05)
+    optimizer = torch.optim.Adam(model.parameters(), lr=INITIAL_LR, weight_decay=.05)
+    scheduler = None
+    if schedule == "plateau":
+        scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(
+            optimizer, mode="min", factor=REDUCED_LR / INITIAL_LR, patience=5,
+            threshold=0, threshold_mode="abs", min_lr=REDUCED_LR,
+        )
     if resume:
         optimizer.load_state_dict(state["optimizer"])
+        if scheduler is not None:
+            if "scheduler" not in state:
+                raise ValueError("Plateau resume requires scheduler state in last.pt")
+            scheduler.load_state_dict(state["scheduler"])
         rng.bit_generator.state = state["rng"]
     for epoch in range(state["epoch"]+1, epochs+1):
         loss = train_epoch(model, optimizer, data, scale, rng, device, cfg, epoch)
-        record = {"epoch": epoch, "train": loss, "lr": optimizer.param_groups[0]["lr"]}
+        record = {"epoch": epoch, "train": loss, "lr": optimizer.param_groups[0]["lr"],
+                  "lr_schedule": schedule}
         state["history"].append(record)
         # Our checkpoint rule: minimum validation score, ties retain earlier
         # weights. No test cases enter selection. The paper does not pin this.
-        if epoch % cfg["val_every"] == 0 or epoch == epochs:
+        scheduled_validation = epoch % cfg["val_every"] == 0
+        if scheduled_validation or epoch == epochs:
             score = evaluate(model, data, scale, "val", device, chunk)["mean"]["score"]
             record["val"] = score
+            # An extra end-of-run check can select best.pt without shifting the
+            # plateau cadence when a run is resumed to a later end epoch.
+            if scheduler is not None:
+                if scheduled_validation:
+                    scheduler.step(score)
+                state["scheduler"] = scheduler.state_dict()
             state.update(epoch=epoch, model=model.state_dict(), optimizer=optimizer.state_dict(),
                          rng=rng.bit_generator.state)
             if score < state["best"]:

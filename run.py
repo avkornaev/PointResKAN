@@ -33,12 +33,20 @@ def main():
             cmd.add_argument("--seed", type=int, default=42)
             cmd.add_argument("--no-skip", action="store_true")
             cmd.add_argument("--resume", action="store_true")
+            cmd.add_argument("--lr-schedule", choices=("baseline", "fixed", "plateau"),
+                             default="baseline", help="learning-rate schedule (default: baseline)")
+            cmd.add_argument("--lr-drop-after", type=positive, metavar="EPOCH",
+                             help="last epoch at 0.0004; required with --lr-schedule fixed")
         if name == "evaluate":
             cmd.add_argument("--checkpoint", type=Path, required=True)
             cmd.add_argument("--split", choices=("train", "val", "test"), required=True)
             cmd.add_argument("--cases-csv", type=Path, help="v23 FT denominators for train/test only")
             cmd.add_argument("--save-fields", action="store_true")
     args = parser.parse_args()
+    if args.command == "train":
+        fixed_schedule = args.lr_schedule == "fixed"
+        if fixed_schedule != (args.lr_drop_after is not None):
+            parser.error("--lr-drop-after is required with --lr-schedule fixed and only valid with fixed")
     data = PairedData(args.data)
     if args.out.resolve().is_relative_to(data.root.resolve()):
         parser.error("Use an output path outside the data folder")
@@ -56,6 +64,11 @@ def main():
     if args.command == "train":
         cfg = dict(seed=args.seed, residual=not args.no_skip, micro=args.micro,
                    nodes=5000, inlet_nodes=300, val_every=args.val_every)
+        # Keep the default config identical to existing baseline checkpoints.
+        if args.lr_schedule != "baseline":
+            cfg["lr_schedule"] = args.lr_schedule
+        if fixed_schedule:
+            cfg["lr_drop_after"] = args.lr_drop_after
         train(data, args.out, cfg, args.epochs, args.device, args.chunk, args.resume)
         return
     if args.cases_csv and args.split == "val":

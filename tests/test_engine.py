@@ -1,11 +1,12 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 import torch
 
-from engine import evaluate, restore, train, relative, references
+from engine import evaluate, restore, snapshot, train, relative, references
 
 
 class Mini:
@@ -77,3 +78,86 @@ class PipelineTests(unittest.TestCase):
             data.digest = "mismatch"
             with self.assertRaises(ValueError):
                 restore(b/"best.pt", data)
+
+
+class TinyModel(torch.nn.Module):
+    def __init__(self, residual):
+        super().__init__()
+        self.output = torch.nn.Linear(3, 4)
+
+    def forward(self, x, inlet):
+        return self.output(x)
+
+
+class ScheduleTests(unittest.TestCase):
+    def setUp(self):
+        self.data = Mini()
+        self.cfg = dict(micro=1, seed=3, residual=True, val_every=2, nodes=7, inlet_nodes=3)
+        model = patch("engine.PointResKAN", TinyModel)
+        model.start()
+        self.addCleanup(model.stop)
+        validation = patch("engine.evaluate", return_value={"mean": {"score": 10.}})
+        self.validate = validation.start()
+        self.addCleanup(validation.stop)
+
+    def test_legacy_baseline_resume_at_drop(self):
+        with TemporaryDirectory() as tmp:
+            out = Path(tmp) / "baseline"
+            train(self.data, out, self.cfg, 1, "cpu", 10)
+            _, _, state = restore(out / "last.pt", self.data)
+            self.assertEqual(state["cfg"], self.cfg)
+            self.assertNotIn("scheduler", state)
+            # Simulate the shape of a pre-schedule checkpoint at epoch 2499.
+            state["epoch"] = state["best_epoch"] = 2499
+            state["history"] = [{"epoch": 2499, "train": 12., "val": 10., "lr": 4e-4}]
+            for name in ("last.pt", "best.pt"):
+                snapshot(out / name, state)
+            history = train(self.data, out, self.cfg, 2501, "cpu", 10, resume=True)
+            self.assertEqual(history[0], state["history"][0])
+            self.assertEqual([row["lr"] for row in history], [4e-4, 4e-4, 1e-4])
+            self.assertEqual(history[-1]["lr_schedule"], "baseline")
+
+    def test_fixed_drop_and_resume_config(self):
+        cfg = dict(self.cfg, lr_schedule="fixed", lr_drop_after=2)
+        with TemporaryDirectory() as tmp:
+            out = Path(tmp) / "fixed"
+            train(self.data, out, cfg, 2, "cpu", 10)
+            for different in (self.cfg, dict(cfg, lr_drop_after=3),
+                              dict(self.cfg, lr_schedule="plateau")):
+                with self.assertRaisesRegex(ValueError, "identical configuration"):
+                    train(self.data, out, different, 3, "cpu", 10, resume=True)
+            history = train(self.data, out, cfg, 3, "cpu", 10, resume=True)
+            self.assertEqual([row["lr"] for row in history], [4e-4, 4e-4, 1e-4])
+            self.assertTrue(all(row["lr_schedule"] == "fixed" for row in history))
+
+    def test_plateau_resume_on_both_sides_of_drop(self):
+        cfg = dict(self.cfg, lr_schedule="plateau")
+        with TemporaryDirectory() as tmp:
+            direct, resumed = Path(tmp) / "direct", Path(tmp) / "resumed"
+            history = train(self.data, direct, cfg, 18, "cpu", 10)
+            train(self.data, resumed, cfg, 1, "cpu", 10)
+            state = restore(resumed / "last.pt", self.data)[2]
+            self.assertEqual(state["scheduler"]["last_epoch"], 0)
+            train(self.data, resumed, cfg, 9, "cpu", 10, resume=True)
+            state = restore(resumed / "last.pt", self.data)[2]
+            self.assertEqual(state["scheduler"]["num_bad_epochs"], 3)
+            train(self.data, resumed, cfg, 14, "cpu", 10, resume=True)
+            state = restore(resumed / "last.pt", self.data)[2]
+            self.assertEqual(state["history"][-1]["lr"], 4e-4)
+            self.assertEqual(state["optimizer"]["param_groups"][0]["lr"], 1e-4)
+            self.assertEqual(state["scheduler"]["last_epoch"], 7)
+            after = train(self.data, resumed, cfg, 18, "cpu", 10, resume=True)
+            self.assertEqual([row["lr"] for row in after], [4e-4] * 14 + [1e-4] * 4)
+            self.assertTrue(all(row["lr_schedule"] == "plateau" for row in after))
+            for epoch in (1, 9):
+                self.assertEqual(after[epoch - 1].pop("val"), 10.)
+            self.assertEqual(after, history)
+            a = restore(direct / "last.pt", self.data)[2]
+            b = restore(resumed / "last.pt", self.data)[2]
+            self.assertEqual(a["scheduler"], b["scheduler"])
+            for name in a["model"]:
+                self.assertTrue(torch.equal(a["model"][name], b["model"][name]))
+            best = restore(resumed / "best.pt", self.data)[2]
+            self.assertEqual(best["epoch"], 1)  # Extra validation can select best.pt.
+            self.assertEqual(best["scheduler"]["last_epoch"], 0)
+            self.assertTrue(all(call.args[3] == "val" for call in self.validate.call_args_list))
